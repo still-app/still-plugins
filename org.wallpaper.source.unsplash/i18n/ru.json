@@ -1,0 +1,33 @@
+{
+  "name": "Unsplash",
+  "description": "Подборки фотографий высокого разрешения Unsplash (тема Wallpapers, поиск, коллекции и фотографы) сразу после запуска или с личным Access Key.",
+  "fields": {
+    "mode": {
+      "label": "Режим источника",
+      "description": "Тема (по умолчанию: wallpapers), Новые, Случайные, Поиск, Коллекция или Фотограф.",
+      "options": {
+        "topic": "Тема (Wallpapers)",
+        "latest": "Новые",
+        "random": "Случайные",
+        "search": "Поиск",
+        "collection": "Коллекция",
+        "user": "Фотограф"
+      }
+    },
+    "identifier": {
+      "label": "Тема, запрос или URL"
+    },
+    "content_filter": {
+      "label": "Фильтр контента",
+      "options": {
+        "high": "Высокий",
+        "low": "Низкий"
+      },
+      "description": "Применяется для режимов поиска и случайного выбора."
+    },
+    "access_key": {
+      "label": "Личный Unsplash Access Key (необязательно)"
+    }
+  },
+  "strings": {}
+}

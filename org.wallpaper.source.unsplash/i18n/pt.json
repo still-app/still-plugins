@@ -1,0 +1,33 @@
+{
+  "name": "Unsplash",
+  "description": "Fotografia em alta resolução do Unsplash (tópico Wallpapers, busca, coleções e fotógrafos) pronta para uso ou com sua própria Access Key.",
+  "fields": {
+    "mode": {
+      "label": "Modo da fonte",
+      "description": "Tópico (padrão: wallpapers), Recentes, Aleatório, Busca, Coleção ou Fotógrafo.",
+      "options": {
+        "topic": "Tópico (Wallpapers)",
+        "latest": "Recentes",
+        "random": "Aleatório",
+        "search": "Busca",
+        "collection": "Coleção",
+        "user": "Fotógrafo"
+      }
+    },
+    "identifier": {
+      "label": "Tópico, busca ou URL"
+    },
+    "content_filter": {
+      "label": "Filtro de conteúdo",
+      "options": {
+        "high": "Alto",
+        "low": "Baixo"
+      },
+      "description": "Aplica-se aos modos Busca e Aleatório."
+    },
+    "access_key": {
+      "label": "Unsplash Access Key pessoal (opcional)"
+    }
+  },
+  "strings": {}
+}

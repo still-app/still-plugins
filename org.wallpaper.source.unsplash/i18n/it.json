@@ -1,0 +1,33 @@
+{
+  "name": "Unsplash",
+  "description": "Fotografia ad alta risoluzione da Unsplash (tema Wallpapers, ricerca, raccolte e fotografi) pronta all'uso o con la tua Access Key.",
+  "fields": {
+    "mode": {
+      "label": "Modalità sorgente",
+      "description": "Tema (predefinito: wallpapers), Recenti, Casuale, Ricerca, Raccolta o Fotografo.",
+      "options": {
+        "topic": "Tema (Wallpapers)",
+        "latest": "Recenti",
+        "random": "Casuale",
+        "search": "Ricerca",
+        "collection": "Raccolta",
+        "user": "Fotografo"
+      }
+    },
+    "identifier": {
+      "label": "Tema, query o URL"
+    },
+    "content_filter": {
+      "label": "Filtro contenuti",
+      "options": {
+        "high": "Alto",
+        "low": "Basso"
+      },
+      "description": "Si applica alle modalità Ricerca e Casuale."
+    },
+    "access_key": {
+      "label": "Unsplash Access Key personale (opzionale)"
+    }
+  },
+  "strings": {}
+}

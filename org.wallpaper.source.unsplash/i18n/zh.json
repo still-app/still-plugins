@@ -1,0 +1,33 @@
+{
+  "name": "Unsplash",
+  "description": "开箱即用浏览 Unsplash 高清精选摄影（壁纸主题、关键词搜索、合集与摄影师），也可填入个人 Access Key 直连官方 API。",
+  "fields": {
+    "mode": {
+      "label": "获取模式",
+      "description": "支持主题（默认 wallpapers）、最新、随机、搜索、合集与摄影师。",
+      "options": {
+        "topic": "主题（壁纸精选）",
+        "latest": "最新",
+        "random": "随机",
+        "search": "搜索",
+        "collection": "合集",
+        "user": "摄影师"
+      }
+    },
+    "identifier": {
+      "label": "主题、关键词或链接"
+    },
+    "content_filter": {
+      "label": "内容过滤强度",
+      "options": {
+        "high": "高",
+        "low": "低"
+      },
+      "description": "适用于搜索与随机模式。"
+    },
+    "access_key": {
+      "label": "个人 Unsplash Access Key（可选）"
+    }
+  },
+  "strings": {}
+}

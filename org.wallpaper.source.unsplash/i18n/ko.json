@@ -1,0 +1,33 @@
+{
+  "name": "Unsplash",
+  "description": "Unsplash 고해상도 사진(배경화면 토픽, 검색, 컬렉션, 사진작가)을 별도 설정 없이 바로 탐색하거나 개인 Access Key로 직접 연결합니다.",
+  "fields": {
+    "mode": {
+      "label": "소스 모드",
+      "description": "토픽(기본값: wallpapers), 최신, 랜덤, 검색, 컬렉션, 사진작가를 지원합니다.",
+      "options": {
+        "topic": "토픽 (배경화면)",
+        "latest": "최신",
+        "random": "랜덤",
+        "search": "검색",
+        "collection": "컬렉션",
+        "user": "사진작가"
+      }
+    },
+    "identifier": {
+      "label": "토픽, 검색어 또는 URL"
+    },
+    "content_filter": {
+      "label": "콘텐츠 필터",
+      "options": {
+        "high": "높음",
+        "low": "낮음"
+      },
+      "description": "검색 및 랜덤 모드에 적용됩니다."
+    },
+    "access_key": {
+      "label": "개인 Unsplash Access Key (선택 사항)"
+    }
+  },
+  "strings": {}
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Unsplash",
+  "description": "Kuratierte hochauflösende Fotografie von Unsplash (Wallpapers-Thema, Suche, Sammlungen und Fotografen) sofort einsatzbereit oder mit eigenem Access Key.",
+  "fields": {
+    "mode": {
+      "label": "Quellmodus",
+      "description": "Thema (Standard: wallpapers), Neueste, Zufällig, Suche, Sammlung oder Fotograf.",
+      "options": {
+        "topic": "Thema (Wallpapers)",
+        "latest": "Neueste",
+        "random": "Zufällig",
+        "search": "Suche",
+        "collection": "Sammlung",
+        "user": "Fotograf"
+      }
+    },
+    "identifier": {
+      "label": "Thema, Suchbegriff oder URL"
+    },
+    "content_filter": {
+      "label": "Inhaltsfilter",
+      "options": {
+        "high": "Hoch",
+        "low": "Niedrig"
+      },
+      "description": "Gilt für Suche und Zufallsmodus."
+    },
+    "access_key": {
+      "label": "Persönlicher Unsplash Access Key (optional)"
+    }
+  },
+  "strings": {}
+}

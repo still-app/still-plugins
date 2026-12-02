@@ -1,0 +1,33 @@
+{
+  "name": "Unsplash",
+  "description": "Curated high-resolution photography from Unsplash (Wallpapers topic, search, collections, and photographers) out of the box, or with your own Access Key.",
+  "fields": {
+    "mode": {
+      "label": "Source mode",
+      "description": "Topic (default: wallpapers), Latest, Random, Search, Collection, or Photographer.",
+      "options": {
+        "topic": "Topic (Wallpapers)",
+        "latest": "Latest",
+        "random": "Random",
+        "search": "Search",
+        "collection": "Collection",
+        "user": "Photographer"
+      }
+    },
+    "identifier": {
+      "label": "Topic, query, or URL"
+    },
+    "content_filter": {
+      "label": "Content filter",
+      "options": {
+        "high": "High",
+        "low": "Low"
+      },
+      "description": "Applies to Search and Random modes."
+    },
+    "access_key": {
+      "label": "Personal Unsplash Access Key (optional)"
+    }
+  },
+  "strings": {}
+}
