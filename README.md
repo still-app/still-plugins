@@ -1,13 +1,13 @@
-# Still plugin channel
+# Still Plugin Channel
 
-Public, independently versioned Still source and image-processing packages.
+Official public plugin update channel for [Still](https://github.com/still-app/still) (still-app/still-plugins).
 
-Subscribe in Still → Plugins → Updates & channels using this repository's `catalog.json` file link. GitHub raw file links and ordinary HTTPS static directories use the same channel format.
+Subscribe in **Still → Plugins → Updates & channels** using this repository's catalog.json raw URL (https://raw.githubusercontent.com/still-app/still-plugins/main/catalog.json). Any standard HTTPS static directory can host third-party channels with the same layout.
 
-The channel contains plugin packages, checksums, corresponding plugin/SDK [source](source.zip), and [dependency notices](THIRD_PARTY_NOTICES.txt). It contains no application runtime data, accounts, keys, or wallpaper library.
+The repository contains signed/hashed WebAssembly plugin packages, catalog.json, corresponding plugin/SDK source ([source.zip](source.zip)), and [third-party notices](THIRD_PARTY_NOTICES.txt). It contains no user runtime data, credentials, or wallpaper files. See the [Plugin Catalog](https://still.numolen.com/docs/plugins/catalog/) and [Channels & Sandbox](https://still.numolen.com/docs/plugins/channels-and-security/) docs for details.
 
-## Building
+## Building from Source
 
-Extract `source.zip`, install Rust's `wasm32-unknown-unknown` target, and run `python scripts/package_plugins.py` inside `Still-plugin-source`. To publish a new version, update the corresponding plugin's Cargo.toml and plugin.toml version together and regenerate the source snapshot. The manual Rebuild channel workflow builds that snapshot and commits only the resulting package files and catalog.
+Extract source.zip, install Rust's wasm32-unknown-unknown target, and run python scripts/package_plugins.py inside the extracted source tree. To publish an update, bump both Cargo.toml and plugin.toml versions together, regenerate the source snapshot, and trigger the **Rebuild channel** workflow.
 
-Clients only upgrade installed packages, verify all four files, preserve configuration, and keep the previous version if validation or migration fails. HTTPS authenticates the subscribed host; the checksums are integrity checks, not an independent publisher signature.
+Clients only upgrade installed packages, verify all package SHA-256 checksums, preserve existing configuration, and keep the previous version if validation or schema migration fails.
